@@ -1,0 +1,27 @@
+{
+  "timestamp": "2026-05-12 15:49:26",
+  "num_samples": 10,
+  "calibration_file": "/home/ht/Panthera-HT_graspnet/Panthera-HT_SDK_my/panthera_python/scripts/hand_eye_calibration_charuco.json",
+  "board_type": "single_aruco_marker",
+  "marker_id": 59,
+  "marker_length_m": 0.102,
+  "position_mean_m": [
+    0.3040662523033789,
+    -0.012474816561438336,
+    0.030729896714001597
+  ],
+  "position_std_mm": [
+    5.587371592943764,
+    4.027529961747626,
+    1.0494473950603218
+  ],
+  "position_peak_to_peak_mm": [
+    15.789558263377469,
+    11.391690434966947,
+    3.873725313403659
+  ],
+  "radial_error_mean_mm": 6.4226550830206985,
+  "radial_error_max_mm": 10.722736297569341,
+  "rotation_error_mean_deg": 2.988037609283059,
+  "rotation_error_max_deg": 4.430874117742819
+}
